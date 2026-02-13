@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Valentine 💖</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  width: 90%;
+  max-width: 360px;
+  background: #ffb6c1;
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  display: none;
+}
+
+.card.active {
+  display: block;
+}
+
+h1 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+p {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  background: #ff3b6f;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff174f;
+}
+
+.flowers {
+  font-size: 60px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="card active">
+  <h1>Happy Valentine’s Day 💕</h1>
+  <p>My Love 😚</p>
+  <button onclick="next()">Next ➜</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="card">
+  <h1>Heart 2 Heart ❤️</h1>
+  <p>
+    To the love of my life,<br><br>
+    You make my life so meaningful and beautiful.
+    I’m so lucky to have you as my Valentine.
+    I love you more than words can say. ♾️
+  </p>
+  <button onclick="next()">Next ➜</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="card">
+  <h1>Flowers For You 🌹</h1>
+  <div class="flowers">💐🌹🌸</div>
+  <p>
+    You are the best part of my life.<br>
+    I can’t imagine a life without you.<br>
+    You will forever be my only option 🫶🏻
+  </p>
+  <button onclick="next()">Next ➜</button>
+</div>
+
+<!-- PAGE 4 -->
+<div class="card">
+  <h1>I Love You 😘</h1>
+  <p>
+    Today, tomorrow, forever ♾️<br>
+    Always yours ❤️
+  </p>
+</div>
+
+<script>
+let index = 0;
+const cards = document.querySelectorAll('.card');
+
+function next() {
+  cards[index].classList.remove('active');
+  index++;
+  if (index < cards.length) {
+    cards[index].classList.add('active');
+  }
+}
+</script>
+
+</body>
+</html>
